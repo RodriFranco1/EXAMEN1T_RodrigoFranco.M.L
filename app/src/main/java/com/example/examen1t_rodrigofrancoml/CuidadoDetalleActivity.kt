@@ -36,7 +36,7 @@ class CuidadoDetalleActivity : AppCompatActivity() {
         if (cuidado.realizado) binding.rbRealizado.isChecked = true
         else binding.rbPendiente.isChecked = true
 
-        // Confirmar: devuelve el cuidado con el estado elegido
+        // Confirmar
         binding.btnConfirmar.setOnClickListener {
             val actualizado = cuidado.copy(realizado = binding.rbRealizado.isChecked)
             setResult(Activity.RESULT_OK, Intent().putExtra(EXTRA_CUIDADO, actualizado))

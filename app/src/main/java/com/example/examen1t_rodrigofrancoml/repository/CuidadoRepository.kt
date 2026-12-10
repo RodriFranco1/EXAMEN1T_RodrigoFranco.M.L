@@ -94,7 +94,7 @@ import java.util.Locale
             ))
         }
 
-        // Me tengo q inventar algo pa que funcione fechaRelativa y lo que hice fue transformarlo en "dias"
+        // Me tengo q inventar algo pa que funcione fechaRelativa y lo que hice fue transformarlo en " int dias"
         fun fechaRelativa(dias: Int): String {
             val cal = Calendar.getInstance()
             cal.add(Calendar.DAY_OF_YEAR, dias)

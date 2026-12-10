@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var adapter: CuidadoAdapter
 
-    // Lista que se muestra, ya ordenada
+    // Lista que se muestra esta ya ordenada
     private val listaVisible = mutableListOf<CuidadoMascota>()
 
     // Recibe el cuidado nuevo desde NuevoCuidadoActivity
@@ -49,7 +49,7 @@ class MainActivity : AppCompatActivity() {
         setSupportActionBar(binding.toolbar)
         title = "PetCare"
 
-        // Datos de ejemplo (solo la primera vez)
+        // Datos de ejemplo
         CuidadoRepository.inicializarDatosEjemplo()
 
         // Al pulsar una fila, abrimos el detalle

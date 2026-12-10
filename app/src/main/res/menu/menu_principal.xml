@@ -2,7 +2,6 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <!-- Icono + siempre visible en la barra -->
     <item
         android:id="@+id/action_anadir"
         android:title="Añadir cuidado"

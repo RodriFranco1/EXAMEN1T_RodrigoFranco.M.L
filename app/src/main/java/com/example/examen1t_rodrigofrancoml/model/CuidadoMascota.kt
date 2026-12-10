@@ -3,7 +3,7 @@ package com.example.examen1t_rodrigofrancoml.model
 import java.io.Serializable
 
 data class CuidadoMascota(
-    // lo asigna el repositorio al guardarlo
+    // lo asigna el repositorio al guardarlo con serializable
     val id: Int = 0,
     val nombreMascota: String,
     val tipoCuidado: String,

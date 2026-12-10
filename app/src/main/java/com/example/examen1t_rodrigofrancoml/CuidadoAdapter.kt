@@ -8,11 +8,13 @@ import com.example.examen1t_rodrigofrancoml.databinding.ItemCuidadoBinding
 import com.example.examen1t_rodrigofrancoml.model.CuidadoMascota
 
 class CuidadoAdapter(
-    private val cuidados: MutableList<CuidadoMascota>, // lista que se muestra
-    private val onClick: (CuidadoMascota) -> Unit       // acción al pulsar una fila
+    //lista
+    private val cuidados: MutableList<CuidadoMascota>,
+    //acción al pulsar (para ver detalles)
+    private val onClick: (CuidadoMascota) -> Unit
 ) : RecyclerView.Adapter<CuidadoAdapter.ViewHolder>() {
 
-    // Con ViewBinding, el ViewHolder guarda el binding de la fila
+    // Con ViewBinding (ViewHolder guarda la correlacion)
     class ViewHolder(val binding: ItemCuidadoBinding) : RecyclerView.ViewHolder(binding.root)
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
