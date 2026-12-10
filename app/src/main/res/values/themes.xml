@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema claro sin ActionBar: usamos nuestra Toolbar -->
+    <style name="Theme.EXAMEN1T_RodrigoFrancoML" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pet_primary</item>
+        <item name="colorOnPrimary">@color/pet_on_primary</item>
+    </style>
+</resources>

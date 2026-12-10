@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:columnCount="3"
+    android:padding="12dp">
+
+    <ImageButton
+        android:id="@+id/imgGato"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Gato"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_gato" />
+
+    <ImageButton
+        android:id="@+id/imgConejo"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Conejo"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_conejo" />
+
+    <ImageButton
+        android:id="@+id/imgLoro"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Loro"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_loro" />
+
+    <ImageButton
+        android:id="@+id/imgPerro"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Perro"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_perro" />
+
+    <ImageButton
+        android:id="@+id/imgTortuga"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Tortuga"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_tortuga" />
+
+    <ImageButton
+        android:id="@+id/imgHamster"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:layout_margin="6dp"
+        android:background="?attr/selectableItemBackground"
+        android:contentDescription="Hámster"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ilustracion_hamster" />
+</GridLayout>
